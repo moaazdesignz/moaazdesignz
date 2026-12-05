@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="344" viewBox="0 0 540 172" role="img" aria-labelledby="title desc">
+<title id="title">Moaaz Ahmed · Pixel studio</title>
+<desc id="desc">A pixel-art workspace at dusk. A glowing monitor loops a geometric poster while steam rises from a cup, beside a window overlooking the city.</desc>
+<defs>
+  <linearGradient id="wall"><stop stop-color="#171a28"/><stop offset="1" stop-color="#343044"/></linearGradient>
+  <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#70649a"/><stop offset=".52" stop-color="#cf90a2"/><stop offset="1" stop-color="#ffbd86"/></linearGradient>
+  <clipPath id="window"><rect x="243" y="18" width="198" height="93"/></clipPath>
+  <clipPath id="screen"><rect x="308" y="82" width="56" height="28"/></clipPath>
+  <style>
+    .steam{animation:rise 3s steps(4,end) infinite}.poster{animation:slide 6s steps(8,end) infinite alternate}.spark{animation:glow 4s steps(3,end) infinite alternate}
+    @keyframes rise{0%{transform:translateY(2px);opacity:.2}45%{opacity:.9}100%{transform:translateY(-4px);opacity:.1}}
+    @keyframes slide{to{transform:translateX(8px)}}@keyframes glow{to{opacity:.25}}
+    @media(prefers-reduced-motion:reduce){.steam,.poster,.spark{animation:none}}
+  </style>
+</defs>
+<rect width="540" height="172" fill="url(#wall)"/>
+<g shape-rendering="crispEdges">
+  <path fill="#101422" d="M224 0h4v172h-4zM234 13h214v106H234z"/>
+  <rect x="238" y="14" width="207" height="102" fill="#705269"/>
+  <g clip-path="url(#window)">
+    <rect x="243" y="18" width="198" height="93" fill="url(#sky)"/>
+    <path fill="#ffe0a5" d="M389 40h12v3h4v4h3v12h-3v4h-4v3h-12v-3h-4v-4h-3V47h3v-4h4z"/>
+    <path fill="#efd1cc" d="M259 44h32v2h-32zM270 40h33v2h-33zM365 70h43v2h-43z"/>
+    <path class="spark" fill="#fff2c9" d="M349 30h2v2h2v2h-2v2h-2v-2h-2v-2h2zM303 53h2v2h-2z"/>
+    <rect x="240" y="93" width="13" height="24" fill="#776485"/>
+<rect x="242" y="103" width="2" height="2" fill="#eeb18e"/>
+<rect x="246" y="103" width="2" height="2" fill="#eeb18e"/>
+<rect x="253" y="87" width="11" height="30" fill="#776485"/>
+<rect x="255" y="97" width="2" height="2" fill="#eeb18e"/>
+<rect x="259" y="103" width="2" height="2" fill="#eeb18e"/>
+<rect x="264" y="84" width="7" height="33" fill="#776485"/>
+<rect x="271" y="81" width="10" height="36" fill="#776485"/>
+<rect x="281" y="81" width="7" height="36" fill="#776485"/>
+<rect x="283" y="91" width="2" height="2" fill="#eeb18e"/>
+<rect x="288" y="79" width="9" height="38" fill="#776485"/>
+<rect x="290" y="83" width="2" height="2" fill="#eeb18e"/>
+<rect x="290" y="95" width="2" height="2" fill="#eeb18e"/>
+<rect x="290" y="101" width="2" height="2" fill="#eeb18e"/>
+<rect x="290" y="107" width="2" height="2" fill="#eeb18e"/>
+<rect x="294" y="107" width="2" height="2" fill="#eeb18e"/>
+<rect x="297" y="93" width="7" height="24" fill="#776485"/>
+<rect x="304" y="82" width="17" height="35" fill="#776485"/>
+<rect x="306" y="86" width="2" height="2" fill="#eeb18e"/>
+<rect x="314" y="86" width="2" height="2" fill="#eeb18e"/>
+<rect x="318" y="86" width="2" height="2" fill="#eeb18e"/>
+<rect x="310" y="92" width="2" height="2" fill="#eeb18e"/>
+<rect x="318" y="92" width="2" height="2" fill="#eeb18e"/>
+<rect x="318" y="98" width="2" height="2" fill="#eeb18e"/>
+<rect x="314" y="104" width="2" height="2" fill="#eeb18e"/>
+<rect x="321" y="83" width="10" height="34" fill="#776485"/>
+<rect x="323" y="87" width="2" height="2" fill="#eeb18e"/>
+<rect x="327" y="87" width="2" height="2" fill="#eeb18e"/>
+<rect x="323" y="105" width="2" height="2" fill="#eeb18e"/>
+<rect x="327" y="105" width="2" height="2" fill="#eeb18e"/>
+<rect x="331" y="84" width="7" height="33" fill="#776485"/>
+<rect x="333" y="100" width="2" height="2" fill="#eeb18e"/>
+<rect x="338" y="90" width="9" height="27" fill="#776485"/>
+<rect x="340" y="106" width="2" height="2" fill="#eeb18e"/>
+<rect x="347" y="81" width="10" height="36" fill="#776485"/>
+<rect x="353" y="85" width="2" height="2" fill="#eeb18e"/>
+<rect x="349" y="97" width="2" height="2" fill="#eeb18e"/>
+<rect x="353" y="103" width="2" height="2" fill="#eeb18e"/>
+<rect x="357" y="89" width="11" height="28" fill="#776485"/>
+<rect x="359" y="99" width="2" height="2" fill="#eeb18e"/>
+<rect x="363" y="105" width="2" height="2" fill="#eeb18e"/>
+<rect x="368" y="80" width="13" height="37" fill="#776485"/>
+<rect x="378" y="84" width="2" height="2" fill="#eeb18e"/>
+<rect x="378" y="90" width="2" height="2" fill="#eeb18e"/>
+<rect x="374" y="96" width="2" height="2" fill="#eeb18e"/>
+<rect x="378" y="102" width="2" height="2" fill="#eeb18e"/>
+<rect x="374" y="108" width="2" height="2" fill="#eeb18e"/>
+<rect x="381" y="94" width="9" height="23" fill="#776485"/>
+<rect x="383" y="104" width="2" height="2" fill="#eeb18e"/>
+<rect x="387" y="104" width="2" height="2" fill="#eeb18e"/>
+<rect x="390" y="84" width="13" height="33" fill="#776485"/>
+<rect x="392" y="94" width="2" height="2" fill="#eeb18e"/>
+<rect x="400" y="94" width="2" height="2" fill="#eeb18e"/>
+<rect x="400" y="106" width="2" height="2" fill="#eeb18e"/>
+<rect x="403" y="85" width="15" height="32" fill="#776485"/>
+<rect x="405" y="95" width="2" height="2" fill="#eeb18e"/>
+<rect x="405" y="101" width="2" height="2" fill="#eeb18e"/>
+<rect x="413" y="101" width="2" height="2" fill="#eeb18e"/>
+<rect x="405" y="107" width="2" height="2" fill="#eeb18e"/>
+<rect x="418" y="85" width="10" height="32" fill="#776485"/>
+<rect x="420" y="89" width="2" height="2" fill="#eeb18e"/>
+<rect x="428" y="89" width="17" height="28" fill="#776485"/>
+<rect x="434" y="93" width="2" height="2" fill="#eeb18e"/>
+<rect x="438" y="93" width="2" height="2" fill="#eeb18e"/>
+<rect x="442" y="93" width="2" height="2" fill="#eeb18e"/>
+<rect x="438" y="99" width="2" height="2" fill="#eeb18e"/>
+<rect x="445" y="94" width="7" height="23" fill="#776485"/>
+<rect x="447" y="98" width="2" height="2" fill="#eeb18e"/>
+<rect x="240" y="100" width="18" height="17" fill="#4a4366"/>
+<rect x="246" y="104" width="2" height="2" fill="#eeb18e"/>
+<rect x="258" y="97" width="8" height="20" fill="#4a4366"/>
+<rect x="266" y="94" width="9" height="23" fill="#4a4366"/>
+<rect x="268" y="98" width="2" height="2" fill="#eeb18e"/>
+<rect x="275" y="101" width="16" height="16" fill="#4a4366"/>
+<rect x="291" y="98" width="17" height="19" fill="#4a4366"/>
+<rect x="301" y="102" width="2" height="2" fill="#eeb18e"/>
+<rect x="293" y="108" width="2" height="2" fill="#eeb18e"/>
+<rect x="308" y="105" width="14" height="12" fill="#4a4366"/>
+<rect x="322" y="92" width="17" height="25" fill="#4a4366"/>
+<rect x="332" y="96" width="2" height="2" fill="#eeb18e"/>
+<rect x="324" y="102" width="2" height="2" fill="#eeb18e"/>
+<rect x="328" y="102" width="2" height="2" fill="#eeb18e"/>
+<rect x="332" y="102" width="2" height="2" fill="#eeb18e"/>
+<rect x="336" y="102" width="2" height="2" fill="#eeb18e"/>
+<rect x="339" y="99" width="11" height="18" fill="#4a4366"/>
+<rect x="341" y="103" width="2" height="2" fill="#eeb18e"/>
+<rect x="345" y="103" width="2" height="2" fill="#eeb18e"/>
+<rect x="350" y="98" width="16" height="19" fill="#4a4366"/>
+<rect x="352" y="102" width="2" height="2" fill="#eeb18e"/>
+<rect x="352" y="108" width="2" height="2" fill="#eeb18e"/>
+<rect x="366" y="89" width="9" height="28" fill="#4a4366"/>
+<rect x="372" y="93" width="2" height="2" fill="#eeb18e"/>
+<rect x="368" y="99" width="2" height="2" fill="#eeb18e"/>
+<rect x="372" y="105" width="2" height="2" fill="#eeb18e"/>
+<rect x="375" y="92" width="18" height="25" fill="#4a4366"/>
+<rect x="377" y="96" width="2" height="2" fill="#eeb18e"/>
+<rect x="385" y="96" width="2" height="2" fill="#eeb18e"/>
+<rect x="377" y="102" width="2" height="2" fill="#eeb18e"/>
+<rect x="385" y="102" width="2" height="2" fill="#eeb18e"/>
+<rect x="389" y="102" width="2" height="2" fill="#eeb18e"/>
+<rect x="389" y="108" width="2" height="2" fill="#eeb18e"/>
+<rect x="393" y="89" width="14" height="28" fill="#4a4366"/>
+<rect x="399" y="93" width="2" height="2" fill="#eeb18e"/>
+<rect x="403" y="99" width="2" height="2" fill="#eeb18e"/>
+<rect x="407" y="103" width="15" height="14" fill="#4a4366"/>
+<rect x="413" y="107" width="2" height="2" fill="#eeb18e"/>
+<rect x="417" y="107" width="2" height="2" fill="#eeb18e"/>
+<rect x="422" y="89" width="8" height="28" fill="#4a4366"/>
+<rect x="428" y="99" width="2" height="2" fill="#eeb18e"/>
+<rect x="424" y="105" width="2" height="2" fill="#eeb18e"/>
+<rect x="428" y="105" width="2" height="2" fill="#eeb18e"/>
+<rect x="430" y="95" width="14" height="22" fill="#4a4366"/>
+<rect x="444" y="92" width="11" height="25" fill="#4a4366"/>
+<rect x="450" y="96" width="2" height="2" fill="#eeb18e"/>
+<rect x="446" y="108" width="2" height="2" fill="#eeb18e"/>
+  </g>
+  <path fill="#47374c" d="M282 17h4v95h-4zM406 17h4v95h-4zM241 61h202v3H241z"/>
+  <path fill="#d09b8d" d="M234 113h216v3H234z"/>
+  <!-- Three screen-printed color studies, pinned over the desk. -->
+  <path fill="#171a28" d="M461 25h27v40h-27zM492 34h27v37h-27z"/>
+  <path fill="#f1c6a2" d="M459 23h27v40h-27z"/><path fill="#ce735e" d="M463 54l17-24v24z"/>
+  <path fill="#aaa1ba" d="M491 32h26v37h-26z"/><path fill="#5a526e" d="M495 40h18v4h-18zm0 7h18v4h-18zm0 7h18v4h-18z"/>
+  <path fill="#e3c391" d="M468 21h8v4h-8zM500 30h8v4h-8z"/>
+  <!-- Worktop, drawers, cable, and the screen. -->
+  <path fill="#171a28" d="M230 129h310v8H230zm10 6h6v37h-6zm230 0h44v37h-44z"/>
+  <path fill="#b47a71" d="M230 125h310v4H230z"/><path fill="#eab190" d="M231 124h309v2H231z"/>
+  <path fill="#514151" d="M472 139h40v12h-40zm0 15h40v12h-40z"/><path fill="#b88b86" d="M487 142h10v2h-10zm0 15h10v2h-10z"/>
+  <path d="M331 113v8h-12v3" stroke="#1c1b27" stroke-width="2" fill="none"/>
+  <path fill="#222133" d="M301 77h70v39h-70zM331 116h10v5h-10zM323 121h26v3h-26z"/>
+  <path fill="#83788e" d="M301 77h70v2h-70zM301 79h2v35h-2z"/>
+  <rect x="306" y="81" width="60" height="30" fill="#191d32"/>
+  <g clip-path="url(#screen)"><rect x="308" y="82" width="56" height="28" fill="#4a4a71"/>
+    <g class="poster" fill="#e59b83"><path d="M298 110l28-28h7l-28 28zm14 0l28-28h7l-28 28zm14 0l28-28h7l-28 28z"/></g>
+    <rect x="344" y="88" width="12" height="15" fill="#f4d3a1"/><path fill="#6a5977" d="M346 91h8v2h-8zm0 4h6v2h-6z"/>
+  </g><rect x="361" y="113" width="3" height="1" fill="#b6dbb1"/>
+  <path fill="#b0a4b6" d="M303 121h17v2h-19v-1zM350 122h14v2h-14z"/>
+  <!-- Mug and steam, sketchbooks, and a potted plant. -->
+  <path fill="#efd0a2" d="M382 112h11v10h-2v2h-7v-2h-2zm11 1h4v6h-4v-2h2v-2h-2z"/>
+  <path class="steam" fill="#d5c7c0" d="M385 104h2v5h-2zm3-3h2v4h-2z"/>
+  <path fill="#a188a7" d="M418 119h28v5h-28z"/><path fill="#d0aa92" d="M421 114h24v4h-24z"/>
+  <path fill="#78907f" d="M263 111v-15h2v15zm1-10l-11-4v-4h6l6 6zm0-4l4-9h6v4l-8 8zm-2 10l-10-4v-4l12 5z"/>
+  <path fill="#c08577" d="M255 110h18v4h-2v9h-12v-9h-4z"/>
+  <path fill="#4d4056" d="M230 167h310v5H230z"/>
+</g>
+<g font-family="Consolas,monospace" fill="#e6b295"><text x="22" y="32" font-size="8" letter-spacing="2">PIXEL STUDIO</text></g>
+<g fill="#f6ebdb" font-family="Verdana,Arial,sans-serif" font-weight="bold" font-size="34" letter-spacing="-1.6"><text x="20" y="83">Moaaz</text><text x="20" y="117">Ahmed</text></g>
+<path stroke="#675261" d="M22 135h175"/><text x="22" y="151" fill="#d7c7ca" font-family="Consolas,monospace" font-size="9">@moaazdesignz</text>
+</svg>
