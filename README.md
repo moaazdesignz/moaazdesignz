@@ -1,1 +1,1 @@
-<img src="./studio.svg" width="100%" alt="Moaaz Ahmed, Senior Graphic Designer. A pixel-art design studio at dusk." />
+<img src="https://raw.githubusercontent.com/moaazdesignz/moaazdesignz/90a32990ecba7cb88d1f1ca2c4d9df9757d314f0/studio.svg" width="100%" alt="Moaaz Ahmed, Senior Graphic Designer. A pixel-art design studio at dusk." />
